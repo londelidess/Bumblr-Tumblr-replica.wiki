@@ -1,9 +1,8 @@
 
 
-![dataschema][def]
+https://github.com/londelidess/group-6-project/issues/2#issue-1823222317
 
 
-[def]:./images/tumblr.png
 
 
 ## `users`---this would be changed cuz we will get real features from appAcademy
