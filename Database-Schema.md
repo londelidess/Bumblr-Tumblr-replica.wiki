@@ -1,9 +1,5 @@
 
-
-https://github.com/londelidess/group-6-project/issues/2#issue-1823222317
-
-
-
+![db-schema](https://github.com/londelidess/group-6-project/assets/121207128/5648875e-ad9a-43db-b989-324765ce7a65)
 
 ## `users`---this would be changed cuz we will get real features from appAcademy
 ```
