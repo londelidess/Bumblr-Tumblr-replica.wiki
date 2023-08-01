@@ -1,13 +1,9 @@
 ```store = {
   session: {},
   posts: {
-     allPosts: {
-    },
-     singlePost: {
-      Owner: {
-        ownerData,
-      },
-    },
+     allPosts: {},
+     currentPost:{},
+     singlePost: {},
   },
 
   comments: {
