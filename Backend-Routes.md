@@ -1,58 +1,90 @@
+## Session
+
+* Users can view all users.
+  - `GET api/posts`
+
+* Users can retrieve a specific user by their ID.
+  - `GET api/users/<id>`
+
+---
+
 ## Posts
 
 * Users can view all posts.
-  - `GET /posts`
+  - `GET api/posts/all`
+
+* Users can retrieve all posts created by the current logged-in user.
+
+  - `GET api/posts/current`
+
+* Users can retrieve a specific post by its ID.
+
+  - `GET api/posts/<post_id>`
 
 * Users can create a post.
-  - `POST /posts`
+  - `POST api/posts`
 
 * Users can update a specific post by its ID.
-  - `PUT /posts/<post_id>`
+  - `PUT api/posts/<post_id>`
 
 * Users can delete a specific post by its ID.
-  - `DELETE /posts/<post_id>`
+  - `DELETE api/posts/<post_id>`
+
+* Users can add media to a specific post by its ID.
+  - `POST api/posts/<post_id>/medias`
+
+* Users can delete a specific media by its ID.
+  - `DELETE api/medias/<id>`
 
 ---
 
 ## Comments
 
-* Users can view all comments on a specific post.
-  - `GET /posts/<post_id>/comments`
+* Users can retrieve all comments for a specific post.
+  - `GET api/comments/<post_id>`
 
 * Users can add a comment to a specific post.
-  - `POST /posts/<post_id>/comments`
+  - `POST api/comments/<post_id>/new`
 
 * Users can update a specific comment on a post.
-  - `PUT /posts/<post_id>/comments/<comment_id>`
+  - `PUT api/comments/<comment_id>`
 
 * Users can delete a specific comment from a post.
-  - `DELETE /posts/<post_id>/comments/<comment_id>`
+  - `DELETE api/comments/<comment_id>`
 
 ---
 
 ## Likes
 
 * Users can view likes on a specific post.
-  - `GET /posts/<post_id>/likes`
+  - `GET api/likes/<post_id>`
+
+* Users can retrieve all likes given by a specific user.
+  - `GET api/likes/users/<user_id>`
+
+* Users can retrieve all likes given by the currently logged-in user.
+  - `GET api/likes/users/current`
 
 * Users can like a specific post.
-  - `POST /posts/<post_id>/likes`
+  - `POST api/likes/<post_id>/likes`
 
 * Users can unlike a specific post.
-  - `DELETE /posts/<post_id>/likes`
+  - `DELETE api/likes/<like_id>`
 
 ---
 
 ## Follows
 
-* Users can view all users they follow.
-  - `GET /users/<user_id>/following`
+* Logged-in users can retrieve a list of users they are following.
+  - `GET api/follows/following`
 
-* Users can follow another user.
-  - `POST /users/<user_id>/follow`
+* Users can retrieve a list of users that another specific user is following.
+  - `GET api/follows/<user_id>/following`
 
-* Users can unfollow another user.
-  - `DELETE /users/<user_id>/unfollow`
+* Logged-in users can follow another user.
+  - `POST api/follows/<user_id>`
 
-(* Users can view all users that follow them.
-  - `GET /users/<user_id>/followers`)
+* Logged-in users can unfollow another user.
+  - `DELETE api/follows/<user_id>`
+
+
