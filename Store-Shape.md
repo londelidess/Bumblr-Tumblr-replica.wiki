@@ -16,19 +16,11 @@
     },
   },
   likes: {
-    user: {
-      [postId]: {
-        postData,
-        Spot: {
-          postData,
-        },
-      },
-    },
-    post: {
-      [postId]: {
-        postData,
-      },
-    },
+     postLikes: [],
+    userLikes: [],
+   },
+  follows: { 
+    loggedInUserFollowing: [],
+    userFollowing: []
   },
-  follows: {},
 };```
