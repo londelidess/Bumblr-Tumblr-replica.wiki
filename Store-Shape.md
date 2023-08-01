@@ -1,4 +1,4 @@
-store = {
+```store = {
   session: {},
   posts: {
      allPosts: {
@@ -35,4 +35,4 @@ store = {
     },
   },
   follows: {},
-};
+};```
