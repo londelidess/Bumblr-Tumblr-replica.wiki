@@ -1,3 +1,22 @@
+Authentication
+
+* Users can check if they're authenticated.
+  - `GET api/auth`
+
+* Users can log in.
+  - `POST api/auth/login`
+
+* Users can log out.
+  - `POST api/auth/login`
+
+* Users can sign up.
+  - `POST api/auth/signup`
+
+* An unauthorized endpoint to handle authentication failures.
+  - `POST api/auth/unauthorized`
+
+---
+
 ## Session
 
 * Users can view all users.
