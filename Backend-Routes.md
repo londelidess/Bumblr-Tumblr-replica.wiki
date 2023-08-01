@@ -1,4 +1,4 @@
-Authentication
+## Authentication
 
 * Users can check if they're authenticated.
   - `GET api/auth`
