@@ -36,5 +36,5 @@ TumblrClone, a Tumblr replica, is a platform where users can share posts, engage
 * Users can follow and unfollow other users.
 * Users have a follower and following count on their profile.
 * The main feed can be filtered to show posts only from followed users.
- .
+ 
   
