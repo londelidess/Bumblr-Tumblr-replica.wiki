@@ -1,8 +1,8 @@
 # MVP List
 
-TumblrClone, a Tumblr replica, is a platform where users can share posts, engage in discussions through comments, express their appreciation via likes, and connect by following each other.
+Bumblr, a Tumblr replica, is a platform where users can share posts, engage in discussions through comments, express their appreciation via likes, and connect by following each other.
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. New account creation, log in, log out, and guest/demo log in
 
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
