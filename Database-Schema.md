@@ -1,3 +1,4 @@
+![Bumblr-schema.png](https://github.com/londelidess/group-6-project/blob/main/images/Bumblr-schema.png))
 
 ![db-schema](https://github.com/londelidess/group-6-project/assets/121207128/5648875e-ad9a-43db-b989-324765ce7a65)
 
