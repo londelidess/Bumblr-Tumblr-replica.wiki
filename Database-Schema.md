@@ -1,6 +1,6 @@
 ![Bumblr-schema.png](https://github.com/londelidess/group-6-project/blob/main/images/Bumblr-schema.png))
 
-## `users`---this would be changed cuz we will get real features from appAcademy
+## `users`
 ```
 ---------------------------------------------------------------------------|
 | column name    | data type    | details                                  |
